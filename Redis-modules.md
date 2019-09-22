@@ -3,4 +3,8 @@ In order to have a module ported - please have a look at sample [RedisJSON (ReJS
 
 General steps:
 1. Make sure your Redis module related functions are using the same `PORT_*` types (`PORT_LONG`, `PORT_LONGLONG`, etc.) - see [redismodule.h](https://github.com/tporadowski/rejson/blob/master/deps/RedisModuleSDK/redismodule.h) and [win32_port.h](https://github.com/tporadowski/rejson/blob/master/deps/RedisModuleSDK/win32_port.h)
-2. Add any adjustments to such a module that are required to make it a) compilable under Windows and b) work according to what Windows provides/supports. Please bare in mind that most (if not all) of those modules were targeting original Redis (for *nix systems), so you may have to replace some calls, directives, etc.
+1. Add any adjustments to such a module that are required to make it:
+    1. compilable under Windows, and
+    1. work according to what Windows provides/supports.
+
+Please bare in mind that most (if not all) of those modules were targeting original Redis (for *nix systems), so you may have to replace some calls, directives, etc.
