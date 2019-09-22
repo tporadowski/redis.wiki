@@ -74,4 +74,4 @@ When submitting an issue that doesn't have a BUG REPORT, please include the foll
 
 If possible describe the steps to reproduce the issue (a script or code that can automate the steps would be ideal).
 
-Report the issue at http://github.com/tporadowski/redis/issues****
+Report the issue at http://github.com/tporadowski/redis/issues
